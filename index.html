@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recent Earthquakes (Personal View)</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 0;
+      padding: 1.25rem;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    .wrap {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.4rem;
+    }
+    .meta {
+      color: #475569;
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+    #map {
+      height: 420px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      margin-bottom: 1.25rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.6rem 0.75rem;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 0.9rem;
+    }
+    th {
+      background: #f1f5f9;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Recent Earthquakes</h1>
+    <div id="meta" class="meta">Loading snapshot...</div>
+    <div id="map"></div>
+    <table>
+      <thead>
+        <tr>
+          <th>Mag</th>
+          <th>Location</th>
+          <th>Time (Local)</th>
+          <th>Depth</th>
+        </tr>
+      </thead>
+      <tbody id="quake-rows"></tbody>
+    </table>
+  </div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+  <script>
+    const map = L.map("map").setView([20, 0], 2);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 18,
+      attribution: "&copy; OpenStreetMap contributors"
+    }).addTo(map);
+
+    async function loadQuakes() {
+      const res = await fetch(`./data/quakes.json?v=${Date.now()}`);
+      const data = await res.json();
+
+      document.getElementById("meta").textContent =
+        `Snapshot updated (UTC): ${data.updated_utc} | Earthquakes listed: ${data.count}`;
+
+      const tbody = document.getElementById("quake-rows");
+      tbody.innerHTML = "";
+
+      for (const q of data.quakes || []) {
+        const radius = Math.max(4, (Number(q.mag) || 1) * 2.5);
+        L.circleMarker([q.lat, q.lon], {
+          radius,
+          color: "#b91c1c",
+          fillColor: "#ef4444",
+          fillOpacity: 0.65,
+          weight: 1
+        })
+          .bindPopup(`<strong>${q.title}</strong><br/>Depth: ${q.depth_km ?? "?"} km`)
+          .addTo(map);
+
+        const tr = document.createElement("tr");
+        const when = q.time_ms ? new Date(q.time_ms).toLocaleString() : "";
+        tr.innerHTML = `
+          <td>${q.mag ?? "?"}</td>
+          <td>${q.url ? `<a href="${q.url}" target="_blank" rel="noopener">${q.place}</a>` : q.place}</td>
+          <td>${when}</td>
+          <td>${q.depth_km != null ? `${Number(q.depth_km).toFixed(1)} km` : "?"}</td>
+        `;
+        tbody.appendChild(tr);
+      }
+    }
+
+    loadQuakes().catch((err) => {
+      document.getElementById("meta").textContent = `Could not load data/quakes.json: ${err}`;
+    });
+  </script>
+</body>
+</html>
