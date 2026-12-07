@@ -1,16 +1,38 @@
 {
-  "updated_utc": "2026-12-07T23:01:06Z",
+  "updated_utc": "2026-12-07T23:13:52Z",
   "count": 75,
   "quakes": [
     {
+      "id": "aka2026yftuxv",
+      "title": "M 1.3 - 23 km N of Four Mile Road, Alaska",
+      "mag": 1.3,
+      "place": "23 km N of Four Mile Road, Alaska",
+      "time_ms": 1796685033067,
+      "lat": 64.816,
+      "lon": -149.109,
+      "depth_km": 7.4,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yftuxv"
+    },
+    {
+      "id": "ci41586944",
+      "title": "M 3.7 - 9 km WSW of Manhattan Beach, CA",
+      "mag": 3.65,
+      "place": "9 km WSW of Manhattan Beach, CA",
+      "time_ms": 1796684330130,
+      "lat": 33.8455,
+      "lon": -118.49783,
+      "depth_km": 10.51,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944"
+    },
+    {
       "id": "nn00927935",
-      "title": "M 1.7 - 21 km NNW of Mina, Nevada",
-      "mag": 1.66,
-      "place": "21 km NNW of Mina, Nevada",
-      "time_ms": 1796682417967,
-      "lat": 38.5682,
-      "lon": -118.2087,
-      "depth_km": 0.1506,
+      "title": "M 1.6 - 22 km NNW of Mina, Nevada",
+      "mag": 1.57,
+      "place": "22 km NNW of Mina, Nevada",
+      "time_ms": 1796682418981,
+      "lat": 38.5797,
+      "lon": -118.1978,
+      "depth_km": 8.9125,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927935"
     },
     {
@@ -804,28 +826,6 @@
       "lon": -122.814002990723,
       "depth_km": 1.83000004291534,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75474936"
-    },
-    {
-      "id": "us6000ugpw",
-      "title": "M 2.5 - 11 km SW of Grace, Idaho",
-      "mag": 2.5,
-      "place": "11 km SW of Grace, Idaho",
-      "time_ms": 1796658000085,
-      "lat": 42.513,
-      "lon": -111.8381,
-      "depth_km": 10,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpw"
-    },
-    {
-      "id": "hv75081847",
-      "title": "M 2.0 - 8 km ESE of P\u0101hala, Hawaii",
-      "mag": 1.96,
-      "place": "8 km ESE of P\u0101hala, Hawaii",
-      "time_ms": 1796657651510,
-      "lat": 19.1860008239746,
-      "lon": -155.39616394043,
-      "depth_km": 35.5299987792969,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75081847"
     }
   ]
 }
