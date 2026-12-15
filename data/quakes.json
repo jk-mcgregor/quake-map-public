@@ -1,7 +1,249 @@
 {
-  "updated_utc": "2026-12-15T15:52:31Z",
+  "updated_utc": "2026-12-15T20:00:30Z",
   "count": 75,
   "quakes": [
+    {
+      "id": "aka2026yuhove",
+      "title": "M 3.5 - 13 km E of Sterling, Alaska",
+      "mag": 3.5,
+      "place": "13 km E of Sterling, Alaska",
+      "time_ms": 1797364700374,
+      "lat": 60.545,
+      "lon": -150.526,
+      "depth_km": 15.1,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuhove"
+    },
+    {
+      "id": "hv75085177",
+      "title": "M 1.7 - 8 km E of P\u0101hala, Hawaii",
+      "mag": 1.71,
+      "place": "8 km E of P\u0101hala, Hawaii",
+      "time_ms": 1797364558450,
+      "lat": 19.2013339996338,
+      "lon": -155.400161743164,
+      "depth_km": 31.6100006103516,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085177"
+    },
+    {
+      "id": "us7000u6e1",
+      "title": "M 5.3 - 24 km NW of Norsup, Vanuatu",
+      "mag": 5.3,
+      "place": "24 km NW of Norsup, Vanuatu",
+      "time_ms": 1797361947705,
+      "lat": -15.9244,
+      "lon": 167.218,
+      "depth_km": 34.061,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1"
+    },
+    {
+      "id": "aka2026yugarz",
+      "title": "M 0.9 - 43 km NE of Pedro Bay, Alaska",
+      "mag": 0.9,
+      "place": "43 km NE of Pedro Bay, Alaska",
+      "time_ms": 1797361922458,
+      "lat": 60.036,
+      "lon": -153.512,
+      "depth_km": 5,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yugarz"
+    },
+    {
+      "id": "ci41590584",
+      "title": "M 1.7 - 7 km SW of Holtville, CA",
+      "mag": 1.71,
+      "place": "7 km SW of Holtville, CA",
+      "time_ms": 1797361240870,
+      "lat": 32.75867,
+      "lon": -115.42267,
+      "depth_km": 11.34,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590584"
+    },
+    {
+      "id": "nc75478746",
+      "title": "M 0.8 - 8 km W of Cobb, CA",
+      "mag": 0.75,
+      "place": "8 km W of Cobb, CA",
+      "time_ms": 1797360915220,
+      "lat": 38.8351669311523,
+      "lon": -122.809997558594,
+      "depth_km": 2.38000011444092,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478746"
+    },
+    {
+      "id": "nc75478741",
+      "title": "M 1.2 - 6 km W of Cobb, CA",
+      "mag": 1.22,
+      "place": "6 km W of Cobb, CA",
+      "time_ms": 1797360643820,
+      "lat": 38.8235015869141,
+      "lon": -122.790832519531,
+      "depth_km": 0.899999976158142,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478741"
+    },
+    {
+      "id": "aka2026yuewud",
+      "title": "M 1.2 - 85 km NW of Karluk, Alaska",
+      "mag": 1.2,
+      "place": "85 km NW of Karluk, Alaska",
+      "time_ms": 1797359854363,
+      "lat": 58.205,
+      "lon": -155.247,
+      "depth_km": 5,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yuewud"
+    },
+    {
+      "id": "nc75478721",
+      "title": "M 0.6 - 9 km WNW of Cobb, CA",
+      "mag": 0.55,
+      "place": "9 km WNW of Cobb, CA",
+      "time_ms": 1797359770180,
+      "lat": 38.8448333740234,
+      "lon": -122.824333190918,
+      "depth_km": 1.70000004768372,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478721"
+    },
+    {
+      "id": "nc75478716",
+      "title": "M 0.6 - 10 km NW of The Geysers, CA",
+      "mag": 0.63,
+      "place": "10 km NW of The Geysers, CA",
+      "time_ms": 1797359592980,
+      "lat": 38.8289985656738,
+      "lon": -122.852996826172,
+      "depth_km": 1.88999998569489,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478716"
+    },
+    {
+      "id": "aka2026yueaya",
+      "title": "M 2.0 - 24 km WNW of Happy Valley, Alaska",
+      "mag": 2,
+      "place": "24 km WNW of Happy Valley, Alaska",
+      "time_ms": 1797358341053,
+      "lat": 60.001,
+      "lon": -152.156,
+      "depth_km": 69.8,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yueaya"
+    },
+    {
+      "id": "pr71541618",
+      "title": "M 3.2 - 51 km N of Lo\u00edza, Puerto Rico",
+      "mag": 3.18,
+      "place": "51 km N of Lo\u00edza, Puerto Rico",
+      "time_ms": 1797357979490,
+      "lat": 18.8993333333333,
+      "lon": -65.909,
+      "depth_km": 22.87,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541618"
+    },
+    {
+      "id": "aka2026yudkfk",
+      "title": "M 2.0 - 30 km WNW of Skwentna, Alaska",
+      "mag": 2,
+      "place": "30 km WNW of Skwentna, Alaska",
+      "time_ms": 1797357185673,
+      "lat": 62.113,
+      "lon": -151.919,
+      "depth_km": 98.5,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yudkfk"
+    },
+    {
+      "id": "us7000u6dl",
+      "title": "M 4.8 - Bonin Islands, Japan region",
+      "mag": 4.8,
+      "place": "Bonin Islands, Japan region",
+      "time_ms": 1797357126042,
+      "lat": 28.5992,
+      "lon": 142.6265,
+      "depth_km": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl"
+    },
+    {
+      "id": "us7000u6dj",
+      "title": "M 4.5 - 48 km SE of Boyuibe, Bolivia",
+      "mag": 4.5,
+      "place": "48 km SE of Boyuibe, Bolivia",
+      "time_ms": 1797357056766,
+      "lat": -20.7411,
+      "lon": -62.9573,
+      "depth_km": 556.13,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj"
+    },
+    {
+      "id": "ci41590568",
+      "title": "M 2.0 - 8 km SSW of Holtville, CA",
+      "mag": 2.04,
+      "place": "8 km SSW of Holtville, CA",
+      "time_ms": 1797357053200,
+      "lat": 32.74767,
+      "lon": -115.41933,
+      "depth_km": 11.67,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590568"
+    },
+    {
+      "id": "us7000u6e7",
+      "title": "M 2.6 - 9 km NW of Guffey, Colorado",
+      "mag": 2.6,
+      "place": "9 km NW of Guffey, Colorado",
+      "time_ms": 1797356160176,
+      "lat": 38.8214,
+      "lon": -105.59,
+      "depth_km": 5,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e7"
+    },
+    {
+      "id": "ci41590560",
+      "title": "M 1.6 - 6 km W of Manhattan Beach, CA",
+      "mag": 1.61,
+      "place": "6 km W of Manhattan Beach, CA",
+      "time_ms": 1797355385730,
+      "lat": 33.87567,
+      "lon": -118.47367,
+      "depth_km": 9.98,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590560"
+    },
+    {
+      "id": "uw714149811",
+      "title": "M 1.4 - 8 km NNE of Lake Marcel-Stillwater, Washington",
+      "mag": 1.4,
+      "place": "8 km NNE of Lake Marcel-Stillwater, Washington",
+      "time_ms": 1797353055300,
+      "lat": 47.7596666666667,
+      "lon": -121.848833333333,
+      "depth_km": 7.33,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714149811"
+    },
+    {
+      "id": "hv75085102",
+      "title": "M 2.3 - 20 km SE of Naalehu, Hawaii",
+      "mag": 2.28,
+      "place": "20 km SE of Naalehu, Hawaii",
+      "time_ms": 1797352364330,
+      "lat": 18.9610004425049,
+      "lon": -155.419998168945,
+      "depth_km": 34.8600006103516,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085102"
+    },
+    {
+      "id": "pr71541613",
+      "title": "M 2.2 - 2 km SSE of Indios, Puerto Rico",
+      "mag": 2.18,
+      "place": "2 km SSE of Indios, Puerto Rico",
+      "time_ms": 1797351076910,
+      "lat": 17.976,
+      "lon": -66.8118333333333,
+      "depth_km": 12.15,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541613"
+    },
+    {
+      "id": "nc75478676",
+      "title": "M 0.7 - 10 km NW of The Geysers, CA",
+      "mag": 0.71,
+      "place": "10 km NW of The Geysers, CA",
+      "time_ms": 1797350983890,
+      "lat": 38.8383331298828,
+      "lon": -122.836334228516,
+      "depth_km": 1.41999995708466,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478676"
+    },
     {
       "id": "aka2026ytzfdd",
       "title": "M 0.5 - 85 km ENE of Port Alsworth, Alaska",
@@ -23,6 +265,28 @@
       "lon": -96.754,
       "depth_km": 5.9,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ok2026ymzs"
+    },
+    {
+      "id": "us7000u6ca",
+      "title": "M 4.5 - 40 km W of Palai\u00f3chora, Greece",
+      "mag": 4.5,
+      "place": "40 km W of Palai\u00f3chora, Greece",
+      "time_ms": 1797348405436,
+      "lat": 35.2901,
+      "lon": 23.2459,
+      "depth_km": 48.9,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca"
+    },
+    {
+      "id": "nc75478661",
+      "title": "M 1.1 - 1 km E of The Geysers, CA",
+      "mag": 1.14,
+      "place": "1 km E of The Geysers, CA",
+      "time_ms": 1797347987790,
+      "lat": 38.7775001525879,
+      "lon": -122.741165161133,
+      "depth_km": 0.920000016689301,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478661"
     },
     {
       "id": "aka2026ytycrf",
@@ -194,10 +458,10 @@
       "title": "M 5.2 - South Sandwich Islands region",
       "mag": 5.2,
       "place": "South Sandwich Islands region",
-      "time_ms": 1797343917536,
-      "lat": -60.2537,
-      "lon": -27.2548,
-      "depth_km": 116.297,
+      "time_ms": 1797343917501,
+      "lat": -60.2123,
+      "lon": -27.3185,
+      "depth_km": 113.689,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw"
     },
     {
@@ -221,6 +485,17 @@
       "lon": -150.653,
       "depth_km": 66.2,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytvwas"
+    },
+    {
+      "id": "us7000u6bu",
+      "title": "M 4.9 - 271 km SSW of Pagar Alam, Indonesia",
+      "mag": 4.9,
+      "place": "271 km SSW of Pagar Alam, Indonesia",
+      "time_ms": 1797343526654,
+      "lat": -6.2893,
+      "lon": 102.2964,
+      "depth_km": 10,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu"
     },
     {
       "id": "aka2026ytvsja",
@@ -254,6 +529,28 @@
       "lon": -122.765663146973,
       "depth_km": 2.30999994277954,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478611"
+    },
+    {
+      "id": "mb90221298",
+      "title": "M 0.2 - 6 km SSE of Hebgen Lake Estates, Montana",
+      "mag": 0.15,
+      "place": "6 km SSE of Hebgen Lake Estates, Montana",
+      "time_ms": 1797342267510,
+      "lat": 44.7168333333333,
+      "lon": -111.167833333333,
+      "depth_km": 1.63,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90221298"
+    },
+    {
+      "id": "hv75085072",
+      "title": "M 3.0 - 12 km WNW of Kalaoa, Hawaii",
+      "mag": 2.96,
+      "place": "12 km WNW of Kalaoa, Hawaii",
+      "time_ms": 1797342026870,
+      "lat": 19.7793333333333,
+      "lon": -156.090833333333,
+      "depth_km": 11.15,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085072"
     },
     {
       "id": "nc75478606",
@@ -345,13 +642,13 @@
     },
     {
       "id": "ci41590488",
-      "title": "M 2.4 - 24 km SSE of Porterville, CA",
-      "mag": 2.35,
+      "title": "M 2.3 - 24 km SSE of Porterville, CA",
+      "mag": 2.32,
       "place": "24 km SSE of Porterville, CA",
-      "time_ms": 1797337649850,
-      "lat": 35.86,
-      "lon": -118.93333,
-      "depth_km": 11.18,
+      "time_ms": 1797337649800,
+      "lat": 35.86217,
+      "lon": -118.93017,
+      "depth_km": 11.51,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590488"
     },
     {
@@ -367,13 +664,13 @@
     },
     {
       "id": "ci41590480",
-      "title": "M 1.9 - 7 km SW of Holtville, CA",
+      "title": "M 1.9 - 6 km SW of Holtville, CA",
       "mag": 1.86,
-      "place": "7 km SW of Holtville, CA",
-      "time_ms": 1797337393680,
-      "lat": 32.76966,
-      "lon": -115.43,
-      "depth_km": 9.8,
+      "place": "6 km SW of Holtville, CA",
+      "time_ms": 1797337393380,
+      "lat": 32.771,
+      "lon": -115.42983,
+      "depth_km": 15.37,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590480"
     },
     {
@@ -399,6 +696,17 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bi"
     },
     {
+      "id": "aka2026ytsfso",
+      "title": "M 3.9 - 144 km S of False Pass, Alaska",
+      "mag": 3.9,
+      "place": "144 km S of False Pass, Alaska",
+      "time_ms": 1797337085529,
+      "lat": 53.555,
+      "lon": -163.289,
+      "depth_km": 5.9,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytsfso"
+    },
+    {
       "id": "aka2026ytrzbe",
       "title": "M 1.8 - 40 km S of Skwentna, Alaska",
       "mag": 1.8,
@@ -411,13 +719,13 @@
     },
     {
       "id": "ci41590464",
-      "title": "M 1.7 - 4 km S of Brawley, CA",
-      "mag": 1.66,
-      "place": "4 km S of Brawley, CA",
-      "time_ms": 1797336664720,
-      "lat": 32.9445,
-      "lon": -115.52766,
-      "depth_km": 8.01,
+      "title": "M 1.6 - 4 km SSE of Brawley, CA",
+      "mag": 1.58,
+      "place": "4 km SSE of Brawley, CA",
+      "time_ms": 1797336664670,
+      "lat": 32.94433,
+      "lon": -115.5205,
+      "depth_km": 8.88,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590464"
     },
     {
@@ -465,6 +773,17 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytrgne"
     },
     {
+      "id": "uw714149631",
+      "title": "M 1.6 - 9 km WNW of Oliver, Canada",
+      "mag": 1.61,
+      "place": "9 km WNW of Oliver, Canada",
+      "time_ms": 1797335192000,
+      "lat": 49.2185,
+      "lon": -119.6765,
+      "depth_km": 0.33,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714149631"
+    },
+    {
       "id": "aka2026ytqxvy",
       "title": "M 0.6 - 71 km NNW of Karluk, Alaska",
       "mag": 0.6,
@@ -474,6 +793,17 @@
       "lon": -154.963,
       "depth_km": 5,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytqxvy"
+    },
+    {
+      "id": "nn00928227",
+      "title": "M 1.5 - 30 km SW of Hawthorne, Nevada",
+      "mag": 1.53,
+      "place": "30 km SW of Hawthorne, Nevada",
+      "time_ms": 1797334602376,
+      "lat": 38.3584,
+      "lon": -118.9037,
+      "depth_km": 6.5237,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928227"
     },
     {
       "id": "aka2026ytqqsy",
@@ -488,344 +818,14 @@
     },
     {
       "id": "aka2026ytqitw",
-      "title": "M 3.3 - 10 km E of Deering, Alaska",
-      "mag": 3.3,
-      "place": "10 km E of Deering, Alaska",
-      "time_ms": 1797333683561,
-      "lat": 66.058,
-      "lon": -162.496,
+      "title": "M 3.2 - 10 km SE of Deering, Alaska",
+      "mag": 3.2,
+      "place": "10 km SE of Deering, Alaska",
+      "time_ms": 1797333684793,
+      "lat": 66.014,
+      "lon": -162.548,
       "depth_km": 5,
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytqitw"
-    },
-    {
-      "id": "us7000u6b8",
-      "title": "M 4.0 - 226 km W of Port McNeill, Canada",
-      "mag": 4,
-      "place": "226 km W of Port McNeill, Canada",
-      "time_ms": 1797333681991,
-      "lat": 50.6721,
-      "lon": -130.2837,
-      "depth_km": 10,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6b8"
-    },
-    {
-      "id": "nc75478566",
-      "title": "M 2.0 - 24 km WNW of Bonny Doon, CA",
-      "mag": 1.99,
-      "place": "24 km WNW of Bonny Doon, CA",
-      "time_ms": 1797333101340,
-      "lat": 37.1196670532227,
-      "lon": -122.400169372559,
-      "depth_km": 5.03000020980835,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478566"
-    },
-    {
-      "id": "aka2026ytpvdg",
-      "title": "M 1.8 - 5 km SSE of Big Lake, Alaska",
-      "mag": 1.8,
-      "place": "5 km SSE of Big Lake, Alaska",
-      "time_ms": 1797332752828,
-      "lat": 61.48,
-      "lon": -149.905,
-      "depth_km": 38.2,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytpvdg"
-    },
-    {
-      "id": "aka2026ytppcn",
-      "title": "M 1.9 - 60 km NW of Beluga, Alaska",
-      "mag": 1.9,
-      "place": "60 km NW of Beluga, Alaska",
-      "time_ms": 1797332350440,
-      "lat": 61.49,
-      "lon": -151.939,
-      "depth_km": 272.1,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytppcn"
-    },
-    {
-      "id": "nc75478561",
-      "title": "M 1.9 - 3 km NE of The Geysers, CA",
-      "mag": 1.85,
-      "place": "3 km NE of The Geysers, CA",
-      "time_ms": 1797332090290,
-      "lat": 38.7963333129883,
-      "lon": -122.737831115723,
-      "depth_km": 0.930000007152557,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478561"
-    },
-    {
-      "id": "aka2026ytplfj",
-      "title": "M 2.1 - 29 km NNW of Fishhook, Alaska",
-      "mag": 2.1,
-      "place": "29 km NNW of Fishhook, Alaska",
-      "time_ms": 1797332072137,
-      "lat": 62,
-      "lon": -149.351,
-      "depth_km": 21,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytplfj"
-    },
-    {
-      "id": "aka2026ytpfvw",
-      "title": "M 1.9 - 44 km SE of Denali National Park, Alaska",
-      "mag": 1.9,
-      "place": "44 km SE of Denali National Park, Alaska",
-      "time_ms": 1797331694925,
-      "lat": 63.257,
-      "lon": -151.09,
-      "depth_km": 4.9,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytpfvw"
-    },
-    {
-      "id": "hv75085032",
-      "title": "M 1.9 - 1 km N of P\u0101hala, Hawaii",
-      "mag": 1.9,
-      "place": "1 km N of P\u0101hala, Hawaii",
-      "time_ms": 1797331675780,
-      "lat": 19.2185001373291,
-      "lon": -155.478668212891,
-      "depth_km": 33.75,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085032"
-    },
-    {
-      "id": "hv75085022",
-      "title": "M 1.9 - 21 km ESE of Naalehu, Hawaii",
-      "mag": 1.87,
-      "place": "21 km ESE of Naalehu, Hawaii",
-      "time_ms": 1797330895480,
-      "lat": 18.9750003814697,
-      "lon": -155.396835327148,
-      "depth_km": 31.0100002288818,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75085022"
-    },
-    {
-      "id": "nc75478556",
-      "title": "M 0.3 - 2 km NNW of The Geysers, CA",
-      "mag": 0.26,
-      "place": "2 km NNW of The Geysers, CA",
-      "time_ms": 1797330656530,
-      "lat": 38.7923316955566,
-      "lon": -122.760498046875,
-      "depth_km": 2.23000001907349,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478556"
-    },
-    {
-      "id": "ci41590448",
-      "title": "M 1.3 - 1 km E of Loma Linda, CA",
-      "mag": 1.27,
-      "place": "1 km E of Loma Linda, CA",
-      "time_ms": 1797330382050,
-      "lat": 34.04767,
-      "lon": -117.24783,
-      "depth_km": 16.92,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41590448"
-    },
-    {
-      "id": "nc75478551",
-      "title": "M 1.8 - 14 km WSW of Toms Place, CA",
-      "mag": 1.75,
-      "place": "14 km WSW of Toms Place, CA",
-      "time_ms": 1797330323520,
-      "lat": 37.525333404541,
-      "lon": -118.831832885742,
-      "depth_km": 3.65000009536743,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478551"
-    },
-    {
-      "id": "aka2026ytofmb",
-      "title": "M 1.9 - 64 km ESE of Ugashik, Alaska",
-      "mag": 1.9,
-      "place": "64 km ESE of Ugashik, Alaska",
-      "time_ms": 1797329871621,
-      "lat": 57.384,
-      "lon": -156.349,
-      "depth_km": 6.1,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytofmb"
-    },
-    {
-      "id": "nc75478546",
-      "title": "M 2.0 - 14 km WSW of Toms Place, CA",
-      "mag": 2.04,
-      "place": "14 km WSW of Toms Place, CA",
-      "time_ms": 1797329618200,
-      "lat": 37.5246658325195,
-      "lon": -118.833335876465,
-      "depth_km": 3.73000001907349,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478546"
-    },
-    {
-      "id": "aka2026ytntyr",
-      "title": "M 2.3 - 1 km SE of Knik, Alaska",
-      "mag": 2.3,
-      "place": "1 km SE of Knik, Alaska",
-      "time_ms": 1797329073040,
-      "lat": 61.451,
-      "lon": -149.713,
-      "depth_km": 17.1,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytntyr"
-    },
-    {
-      "id": "aka2026ytnlhl",
-      "title": "M 2.2 - 71 km WNW of Ninilchik, Alaska",
-      "mag": 2.2,
-      "place": "71 km WNW of Ninilchik, Alaska",
-      "time_ms": 1797328480072,
-      "lat": 60.22,
-      "lon": -152.911,
-      "depth_km": 108,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytnlhl"
-    },
-    {
-      "id": "us7000u6ay",
-      "title": "M 4.3 - 42 km SSE of Adak, Alaska",
-      "mag": 4.3,
-      "place": "42 km SSE of Adak, Alaska",
-      "time_ms": 1797328291542,
-      "lat": 51.5043,
-      "lon": -176.4916,
-      "depth_km": 52.078,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ay"
-    },
-    {
-      "id": "aka2026ytmikp",
-      "title": "M 2.5 - 27 km SW of Anchor Point, Alaska",
-      "mag": 2.5,
-      "place": "27 km SW of Anchor Point, Alaska",
-      "time_ms": 1797326472908,
-      "lat": 59.612,
-      "lon": -152.185,
-      "depth_km": 71.6,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytmikp"
-    },
-    {
-      "id": "nc75478541",
-      "title": "M 0.3 - 10 km NW of The Geysers, CA",
-      "mag": 0.32,
-      "place": "10 km NW of The Geysers, CA",
-      "time_ms": 1797326146420,
-      "lat": 38.8395004272461,
-      "lon": -122.835334777832,
-      "depth_km": 1.29999995231628,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478541"
-    },
-    {
-      "id": "aka2026ytlrzq",
-      "title": "M 0.8 - 86 km NW of Karluk, Alaska",
-      "mag": 0.8,
-      "place": "86 km NW of Karluk, Alaska",
-      "time_ms": 1797325338731,
-      "lat": 58.197,
-      "lon": -155.313,
-      "depth_km": 5.8,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytlrzq"
-    },
-    {
-      "id": "us7000u6ai",
-      "title": "M 3.1 - 8 km N of Guffey, Colorado",
-      "mag": 3.1,
-      "place": "8 km N of Guffey, Colorado",
-      "time_ms": 1797325130533,
-      "lat": 38.83,
-      "lon": -105.5298,
-      "depth_km": 5,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ai"
-    },
-    {
-      "id": "aka2026ytlovm",
-      "title": "M 2.1 - 35 km NNW of Valdez, Alaska",
-      "mag": 2.1,
-      "place": "35 km NNW of Valdez, Alaska",
-      "time_ms": 1797325125586,
-      "lat": 61.437,
-      "lon": -146.535,
-      "depth_km": 19,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytlovm"
-    },
-    {
-      "id": "aka2026ytlldn",
-      "title": "M 2.2 - 61 km E of Pedro Bay, Alaska",
-      "mag": 2.2,
-      "place": "61 km E of Pedro Bay, Alaska",
-      "time_ms": 1797324867167,
-      "lat": 59.822,
-      "lon": -153.006,
-      "depth_km": 119.8,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytlldn"
-    },
-    {
-      "id": "hv75084997",
-      "title": "M 1.8 - 22 km ESE of Naalehu, Hawaii",
-      "mag": 1.77,
-      "place": "22 km ESE of Naalehu, Hawaii",
-      "time_ms": 1797324792170,
-      "lat": 18.9763336181641,
-      "lon": -155.386993408203,
-      "depth_km": 32.4199981689453,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75084997"
-    },
-    {
-      "id": "aka2026ytljwi",
-      "title": "M 2.5 - 45 km ENE of Pedro Bay, Alaska",
-      "mag": 2.5,
-      "place": "45 km ENE of Pedro Bay, Alaska",
-      "time_ms": 1797324775248,
-      "lat": 59.892,
-      "lon": -153.317,
-      "depth_km": 150.5,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytljwi"
-    },
-    {
-      "id": "nn00928220",
-      "title": "M 1.5 - 1 km N of Dixon Lane-Meadow Creek, California",
-      "mag": 1.53,
-      "place": "1 km N of Dixon Lane-Meadow Creek, California",
-      "time_ms": 1797324617303,
-      "lat": 37.4007,
-      "lon": -118.418,
-      "depth_km": 3.4998,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928220"
-    },
-    {
-      "id": "nc75478536",
-      "title": "M 0.8 - 5 km NW of The Geysers, CA",
-      "mag": 0.83,
-      "place": "5 km NW of The Geysers, CA",
-      "time_ms": 1797324119180,
-      "lat": 38.8063316345215,
-      "lon": -122.797332763672,
-      "depth_km": 3.10999989509583,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478536"
-    },
-    {
-      "id": "nc75478526",
-      "title": "M 1.3 - 5 km W of Cobb, CA",
-      "mag": 1.3,
-      "place": "5 km W of Cobb, CA",
-      "time_ms": 1797323861190,
-      "lat": 38.8193321228027,
-      "lon": -122.780334472656,
-      "depth_km": 0.280000001192093,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478526"
-    },
-    {
-      "id": "nc75478521",
-      "title": "M 1.2 - 13 km N of Morgan Hill, CA",
-      "mag": 1.22,
-      "place": "13 km N of Morgan Hill, CA",
-      "time_ms": 1797322891450,
-      "lat": 37.2493324279785,
-      "lon": -121.634002685547,
-      "depth_km": 3.86999988555908,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75478521"
-    },
-    {
-      "id": "us7000u6ac",
-      "title": "M 4.8 - 48 km E of Ossora, Russia",
-      "mag": 4.8,
-      "place": "48 km E of Ossora, Russia",
-      "time_ms": 1797322091754,
-      "lat": 59.2538,
-      "lon": 163.9162,
-      "depth_km": 27.735,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac"
     }
   ]
 }
